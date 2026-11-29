@@ -1,4 +1,4 @@
-﻿# Product Management System
+``﻿# Product Management System
 
 A full-stack inventory application built with Spring Boot, Spring Data JPA, Bootstrap 5, and vanilla JavaScript. The UI is served from `src/main/resources/static/` and calls the REST API using `fetch()`.
 
@@ -62,3 +62,19 @@ Example create body:
 ```
 
 The dynamic top-stock limit uses `PageRequest` with a pageable Spring Data query.
+## Application Screenshots
+
+### 1. Main Interface
+![Main Interface](output/interface.png)
+
+### 2. Add Product
+![Add Product](output/add.png)
+
+### 3. Edit Product
+![Edit Product](output/edit.png)
+
+### 4. Delete Product
+![Delete Product](output/delete.png)
+
+### 5. Product Reports
+![Product Reports](output/productreports.png)
