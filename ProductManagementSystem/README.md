@@ -199,7 +199,20 @@ GitHub: [Tailor-Akash006](https://github.com/Tailor-Akash006)
 
 ![H2 Database Console](output/h2%20console.png)
 
-## Application Screenshots
+localhost output 
+### Category Report
+![Category Report](output/category.png)
+
+### Products API
+![Products API](output/products.png)
+
+### Reports API
+![Reports API](output/reports.png)
+
+### Top Stock Report
+![Top Stock Report](output/topstock.png)
+
+## Application Screenshots link
 
 ### 1. Main Dashboard – Product Management System
 https://github.com/Tailor-Akash006/ProductManagementSystem/blob/main/ProductManagementSystem/output/interface.png
