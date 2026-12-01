@@ -199,3 +199,22 @@ GitHub: [Tailor-Akash006](https://github.com/Tailor-Akash006)
 
 ![H2 Database Console](output/h2%20console.png)
 
+## Application Screenshots
+
+### 1. Main Dashboard – Product Management System
+https://github.com/Tailor-Akash006/ProductManagementSystem/blob/main/ProductManagementSystem/output/interface.png
+
+### 2. Add New Product – Product Registration
+https://github.com/Tailor-Akash006/ProductManagementSystem/blob/main/ProductManagementSystem/output/add.png
+
+### 3. Edit Product – Update Product Details
+https://github.com/Tailor-Akash006/ProductManagementSystem/blob/main/ProductManagementSystem/output/edit.png
+
+### 4. Delete Product – Product Removal
+https://github.com/Tailor-Akash006/ProductManagementSystem/blob/main/ProductManagementSystem/output/delete.png
+
+### 5. Product Reports – Price, Category & Top Stock Filtering
+https://github.com/Tailor-Akash006/ProductManagementSystem/blob/main/ProductManagementSystem/output/productreports.png
+
+### 6. H2 Database Console – Backend Database Management
+https://github.com/Tailor-Akash006/ProductManagementSystem/blob/main/ProductManagementSystem/output/h2%20console.png
