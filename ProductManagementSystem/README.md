@@ -154,52 +154,9 @@ The application uses a file-based H2 database to maintain product records across
 
 ![H2 Database Console](output/h2%20console.png)
 
-## Database Management
 
-The application uses **H2 Database with Spring Data JPA** for storing and managing product information.
+localhost output
 
-The `PRODUCTS` table stores:
-
-- Product ID
-- Product Name
-- Category
-- Price
-- Quantity
-
-Spring Data JPA handles database operations through the repository layer.
-
-## Author
-
-**Akash M Tailor**
-
-GitHub: [Tailor-Akash006](https://github.com/Tailor-Akash006)
-
----
-
-*Product Management System – A Spring Boot Full-Stack Mini Project.*
-## Application Screenshots
-
-### 1. Main Interface
-![Main Interface](output/interface.png)
-
-### 2. Add Product
-![Add Product](output/add.png)
-
-### 3. Edit Product
-![Edit Product](output/edit.png)
-
-### 4. Delete Product
-![Delete Product](output/delete.png)
-
-### 5. Product Reports
-![Product Reports](output/productreports.png)
-
-
-### 6. H2 Database Console
-
-![H2 Database Console](output/h2%20console.png)
-
-localhost output 
 ### Category Report
 ![Category Report](output/category.png)
 
