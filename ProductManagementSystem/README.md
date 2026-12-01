@@ -78,3 +78,9 @@ The dynamic top-stock limit uses `PageRequest` with a pageable Spring Data query
 
 ### 5. Product Reports
 ![Product Reports](output/productreports.png)
+
+
+### 6. H2 Database Console
+
+![H2 Database Console](output/h2%20console.png)
+
