@@ -155,7 +155,7 @@ The application uses a file-based H2 database to maintain product records across
 ![H2 Database Console](output/h2%20console.png)
 
 
-localhost output
+LOCALHOST OUTPUTS :
 
 ### Category Report
 ![Category Report](output/category.png)
